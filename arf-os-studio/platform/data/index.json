@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T02:01:35.629Z",
+ "updatedAt": "2026-11-29T00:41:14.892Z",
  "sets": [
   {
    "symbol": "XAUUSD",
@@ -9,7 +9,7 @@
    "market": "sessions",
    "timeframe": "60",
    "file": "XAUUSD_60.csv",
-   "bars": 13705,
+   "bars": 13768,
    "from": 1720411200000,
    "to": 1795802400000
   },
@@ -21,7 +21,7 @@
    "market": "sessions",
    "timeframe": "240",
    "file": "XAUUSD_240.csv",
-   "bars": 3709,
+   "bars": 3726,
    "from": 1720411200000,
    "to": 1795795200000
   },
@@ -45,7 +45,7 @@
    "market": "sessions",
    "timeframe": "60",
    "file": "XAGUSD_60.csv",
-   "bars": 13697,
+   "bars": 13763,
    "from": 1720411200000,
    "to": 1795802400000
   },
@@ -57,7 +57,7 @@
    "market": "sessions",
    "timeframe": "240",
    "file": "XAGUSD_240.csv",
-   "bars": 3709,
+   "bars": 3726,
    "from": 1720411200000,
    "to": 1795795200000
   },
@@ -81,7 +81,7 @@
    "market": "sessions",
    "timeframe": "60",
    "file": "EURUSD_60.csv",
-   "bars": 17201,
+   "bars": 17264,
    "from": 1707696000000,
    "to": 1795816800000
   },
@@ -93,7 +93,7 @@
    "market": "sessions",
    "timeframe": "240",
    "file": "EURUSD_240.csv",
-   "bars": 4436,
+   "bars": 4453,
    "from": 1707696000000,
    "to": 1795809600000
   },
@@ -117,7 +117,7 @@
    "market": "sessions",
    "timeframe": "60",
    "file": "GBPUSD_60.csv",
-   "bars": 17204,
+   "bars": 17267,
    "from": 1707696000000,
    "to": 1795816800000
   },
@@ -129,7 +129,7 @@
    "market": "sessions",
    "timeframe": "240",
    "file": "GBPUSD_240.csv",
-   "bars": 4436,
+   "bars": 4453,
    "from": 1707696000000,
    "to": 1795809600000
   },
@@ -153,9 +153,9 @@
    "market": "sessions",
    "timeframe": "60",
    "file": "USDJPY_60.csv",
-   "bars": 17107,
+   "bars": 17170,
    "from": 1707696000000,
-   "to": 1795816800000
+   "to": 1795823940000
   },
   {
    "symbol": "USDJPY",
@@ -165,7 +165,7 @@
    "market": "sessions",
    "timeframe": "240",
    "file": "USDJPY_240.csv",
-   "bars": 4433,
+   "bars": 4450,
    "from": 1707696000000,
    "to": 1795809600000
   },
@@ -177,9 +177,9 @@
    "market": "sessions",
    "timeframe": "1D",
    "file": "USDJPY_1D.csv",
-   "bars": 2602,
+   "bars": 2603,
    "from": 1480291200000,
-   "to": 1795737600000
+   "to": 1795824000000
   },
   {
    "symbol": "AUDUSD",
@@ -189,9 +189,9 @@
    "market": "sessions",
    "timeframe": "60",
    "file": "AUDUSD_60.csv",
-   "bars": 17269,
+   "bars": 17333,
    "from": 1707696000000,
-   "to": 1795820400000
+   "to": 1795823940000
   },
   {
    "symbol": "AUDUSD",
@@ -201,7 +201,7 @@
    "market": "sessions",
    "timeframe": "240",
    "file": "AUDUSD_240.csv",
-   "bars": 4445,
+   "bars": 4462,
    "from": 1707696000000,
    "to": 1795809600000
   },
@@ -213,9 +213,9 @@
    "market": "sessions",
    "timeframe": "1D",
    "file": "AUDUSD_1D.csv",
-   "bars": 2602,
+   "bars": 2603,
    "from": 1480291200000,
-   "to": 1795737600000
+   "to": 1795824000000
   },
   {
    "symbol": "GBPJPY",
@@ -225,9 +225,9 @@
    "market": "sessions",
    "timeframe": "60",
    "file": "GBPJPY_60.csv",
-   "bars": 17206,
+   "bars": 17270,
    "from": 1707696000000,
-   "to": 1795816800000
+   "to": 1795823940000
   },
   {
    "symbol": "GBPJPY",
@@ -237,7 +237,7 @@
    "market": "sessions",
    "timeframe": "240",
    "file": "GBPJPY_240.csv",
-   "bars": 4437,
+   "bars": 4454,
    "from": 1707696000000,
    "to": 1795809600000
   },
@@ -249,9 +249,9 @@
    "market": "sessions",
    "timeframe": "1D",
    "file": "GBPJPY_1D.csv",
-   "bars": 2603,
+   "bars": 2604,
    "from": 1480291200000,
-   "to": 1795737600000
+   "to": 1795824000000
   },
   {
    "symbol": "NAS100",
@@ -261,7 +261,7 @@
    "market": "sessions",
    "timeframe": "60",
    "file": "NAS100_60.csv",
-   "bars": 13671,
+   "bars": 13734,
    "from": 1720411200000,
    "to": 1795802400000
   },
@@ -273,7 +273,7 @@
    "market": "sessions",
    "timeframe": "240",
    "file": "NAS100_240.csv",
-   "bars": 3701,
+   "bars": 3718,
    "from": 1720411200000,
    "to": 1795795200000
   },
@@ -297,7 +297,7 @@
    "market": "sessions",
    "timeframe": "60",
    "file": "SPX500_60.csv",
-   "bars": 13674,
+   "bars": 13738,
    "from": 1720411200000,
    "to": 1795802400000
   },
@@ -309,7 +309,7 @@
    "market": "sessions",
    "timeframe": "240",
    "file": "SPX500_240.csv",
-   "bars": 3703,
+   "bars": 3720,
    "from": 1720411200000,
    "to": 1795795200000
   },
@@ -333,7 +333,7 @@
    "market": "sessions",
    "timeframe": "60",
    "file": "US30_60.csv",
-   "bars": 13663,
+   "bars": 13728,
    "from": 1720411200000,
    "to": 1795802400000
   },
@@ -345,7 +345,7 @@
    "market": "sessions",
    "timeframe": "240",
    "file": "US30_240.csv",
-   "bars": 3702,
+   "bars": 3719,
    "from": 1720411200000,
    "to": 1795795200000
   },
@@ -369,7 +369,7 @@
    "market": "sessions",
    "timeframe": "60",
    "file": "USOIL_60.csv",
-   "bars": 13542,
+   "bars": 13607,
    "from": 1720411200000,
    "to": 1795802400000
   },
@@ -381,7 +381,7 @@
    "market": "sessions",
    "timeframe": "240",
    "file": "USOIL_240.csv",
-   "bars": 3682,
+   "bars": 3699,
    "from": 1720411200000,
    "to": 1795795200000
   },
@@ -406,8 +406,8 @@
    "timeframe": "60",
    "file": "BTCUSDT_60.csv",
    "bars": 17519,
-   "from": 1732762800000,
-   "to": 1795827600000
+   "from": 1732842000000,
+   "to": 1795906800000
   },
   {
    "symbol": "BTCUSDT",
@@ -418,8 +418,8 @@
    "timeframe": "240",
    "file": "BTCUSDT_240.csv",
    "bars": 6569,
-   "from": 1701230400000,
-   "to": 1795809600000
+   "from": 1701316800000,
+   "to": 1795896000000
   },
   {
    "symbol": "BTCUSDT",
@@ -430,8 +430,8 @@
    "timeframe": "1D",
    "file": "BTCUSDT_1D.csv",
    "bars": 2919,
-   "from": 1543622400000,
-   "to": 1795737600000
+   "from": 1543708800000,
+   "to": 1795824000000
   },
   {
    "symbol": "ETHUSDT",
@@ -442,8 +442,8 @@
    "timeframe": "60",
    "file": "ETHUSDT_60.csv",
    "bars": 17519,
-   "from": 1732762800000,
-   "to": 1795827600000
+   "from": 1732842000000,
+   "to": 1795906800000
   },
   {
    "symbol": "ETHUSDT",
@@ -454,8 +454,8 @@
    "timeframe": "240",
    "file": "ETHUSDT_240.csv",
    "bars": 6569,
-   "from": 1701230400000,
-   "to": 1795809600000
+   "from": 1701316800000,
+   "to": 1795896000000
   },
   {
    "symbol": "ETHUSDT",
@@ -466,8 +466,8 @@
    "timeframe": "1D",
    "file": "ETHUSDT_1D.csv",
    "bars": 2919,
-   "from": 1543622400000,
-   "to": 1795737600000
+   "from": 1543708800000,
+   "to": 1795824000000
   },
   {
    "symbol": "SOLUSDT",
@@ -478,8 +478,8 @@
    "timeframe": "60",
    "file": "SOLUSDT_60.csv",
    "bars": 17519,
-   "from": 1732762800000,
-   "to": 1795827600000
+   "from": 1732842000000,
+   "to": 1795906800000
   },
   {
    "symbol": "SOLUSDT",
@@ -490,8 +490,8 @@
    "timeframe": "240",
    "file": "SOLUSDT_240.csv",
    "bars": 6569,
-   "from": 1701230400000,
-   "to": 1795809600000
+   "from": 1701316800000,
+   "to": 1795896000000
   },
   {
    "symbol": "SOLUSDT",
@@ -501,9 +501,9 @@
    "market": "24x7",
    "timeframe": "1D",
    "file": "SOLUSDT_1D.csv",
-   "bars": 2300,
+   "bars": 2301,
    "from": 1597104000000,
-   "to": 1795737600000
+   "to": 1795824000000
   },
   {
    "symbol": "XRPUSDT",
@@ -514,8 +514,8 @@
    "timeframe": "60",
    "file": "XRPUSDT_60.csv",
    "bars": 17519,
-   "from": 1732762800000,
-   "to": 1795827600000
+   "from": 1732842000000,
+   "to": 1795906800000
   },
   {
    "symbol": "XRPUSDT",
@@ -526,8 +526,8 @@
    "timeframe": "240",
    "file": "XRPUSDT_240.csv",
    "bars": 6569,
-   "from": 1701230400000,
-   "to": 1795809600000
+   "from": 1701316800000,
+   "to": 1795896000000
   },
   {
    "symbol": "XRPUSDT",
@@ -538,8 +538,8 @@
    "timeframe": "1D",
    "file": "XRPUSDT_1D.csv",
    "bars": 2919,
-   "from": 1543622400000,
-   "to": 1795737600000
+   "from": 1543708800000,
+   "to": 1795824000000
   },
   {
    "symbol": "BNBUSDT",
@@ -550,8 +550,8 @@
    "timeframe": "60",
    "file": "BNBUSDT_60.csv",
    "bars": 17519,
-   "from": 1732762800000,
-   "to": 1795827600000
+   "from": 1732842000000,
+   "to": 1795906800000
   },
   {
    "symbol": "BNBUSDT",
@@ -562,8 +562,8 @@
    "timeframe": "240",
    "file": "BNBUSDT_240.csv",
    "bars": 6569,
-   "from": 1701230400000,
-   "to": 1795809600000
+   "from": 1701316800000,
+   "to": 1795896000000
   },
   {
    "symbol": "BNBUSDT",
@@ -574,8 +574,8 @@
    "timeframe": "1D",
    "file": "BNBUSDT_1D.csv",
    "bars": 2919,
-   "from": 1543622400000,
-   "to": 1795737600000
+   "from": 1543708800000,
+   "to": 1795824000000
   },
   {
    "symbol": "DOGEUSDT",
@@ -586,8 +586,8 @@
    "timeframe": "60",
    "file": "DOGEUSDT_60.csv",
    "bars": 17519,
-   "from": 1732762800000,
-   "to": 1795827600000
+   "from": 1732842000000,
+   "to": 1795906800000
   },
   {
    "symbol": "DOGEUSDT",
@@ -598,8 +598,8 @@
    "timeframe": "240",
    "file": "DOGEUSDT_240.csv",
    "bars": 6569,
-   "from": 1701230400000,
-   "to": 1795809600000
+   "from": 1701316800000,
+   "to": 1795896000000
   },
   {
    "symbol": "DOGEUSDT",
@@ -609,9 +609,9 @@
    "market": "24x7",
    "timeframe": "1D",
    "file": "DOGEUSDT_1D.csv",
-   "bars": 2703,
+   "bars": 2704,
    "from": 1562284800000,
-   "to": 1795737600000
+   "to": 1795824000000
   },
   {
    "symbol": "PAXGUSDT",
@@ -622,8 +622,8 @@
    "timeframe": "60",
    "file": "PAXGUSDT_60.csv",
    "bars": 17519,
-   "from": 1732762800000,
-   "to": 1795827600000
+   "from": 1732842000000,
+   "to": 1795906800000
   },
   {
    "symbol": "PAXGUSDT",
@@ -634,8 +634,8 @@
    "timeframe": "240",
    "file": "PAXGUSDT_240.csv",
    "bars": 6569,
-   "from": 1701230400000,
-   "to": 1795809600000
+   "from": 1701316800000,
+   "to": 1795896000000
   },
   {
    "symbol": "PAXGUSDT",
@@ -645,9 +645,9 @@
    "market": "24x7",
    "timeframe": "1D",
    "file": "PAXGUSDT_1D.csv",
-   "bars": 2283,
+   "bars": 2284,
    "from": 1598572800000,
-   "to": 1795737600000
+   "to": 1795824000000
   }
  ],
  "failures": []
