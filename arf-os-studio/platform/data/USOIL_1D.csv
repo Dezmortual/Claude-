@@ -1,6 +1,5 @@
 #ARF-DATA v1 source=yahoo:CL=F symbol=USOIL timeframe=1D tick=0.001 market=sessions
 time,open,high,low,close,volume
-1480896000,51.46,52.42,50.93,51.79,600782
 1480982400,50.97,51.6,50.28,50.93,642746
 1481068800,50.93,51.2,49.72,49.77,816879
 1481155200,49.88,50.98,49.61,50.84,780062
