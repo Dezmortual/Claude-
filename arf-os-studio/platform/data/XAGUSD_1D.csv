@@ -1,6 +1,5 @@
 #ARF-DATA v1 source=yahoo:SI=F symbol=XAGUSD timeframe=1D tick=0.001 market=sessions
 time,open,high,low,close,volume
-1481241600,16.98,17.02,16.82,16.897,186
 1481500800,16.83,17.145,16.83,17.116,104
 1481587200,17.075,17.15,16.765,16.911,201
 1481673600,17.14,17.152,16.8,17.152,164
